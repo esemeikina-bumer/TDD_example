@@ -11,22 +11,32 @@ import java.util.Map;
 //
 //    }
     public class PhoneBook {
-        private Map<String, String> contacts = new HashMap<>();
+    private Map<String, String> nameToNumber = new HashMap<>();
+    private Map<String, String> numberToName = new HashMap<>();
 
-        public int add(String name, String phoneNumber) {
-            // Если имени нет - добавляем, если есть - ничего не делаем
-            if (!contacts.containsKey(name)) {
-                contacts.put(name, phoneNumber);
-            }
-            // Возвращаем количество контактов (размер мапы)
-            return contacts.size();
+    public int add(String name, String phoneNumber) {
+        // Если имени нет - добавляем, если есть - ничего не делаем
+        if (!nameToNumber.containsKey(name)) {
+            nameToNumber.put(name, phoneNumber);
+            numberToName.put(phoneNumber,name);
         }
+        // Возвращаем количество контактов (размер мапы)
+        return nameToNumber.size();
+    }
 
-        //Создать пустой метод-заглушку findByNumber в классе PhoneBook, который только возвращает null.
+    //Создать пустой метод-заглушку findByNumber в классе PhoneBook, который только возвращает null.
     //findByNumber — найти имя по номеру без полного перебора;
-        public String findByNumber(String number){
-            return null;
-        }
+//        public String findByNumber(String number){
+//            return null;
+//        }
+    //Реализовать метод findByNumber так, чтобы все тесты проходили.
+
+    public String findByNumber(String number) {
+        // Если номера нет в книге - возвращаем null
+        //пришлось добавить мапу
+        return numberToName.get(number);
+    }
+
 
 }
 
