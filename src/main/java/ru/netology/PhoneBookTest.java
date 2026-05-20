@@ -11,6 +11,13 @@ public class PhoneBookTest {
         int result = phoneBook.add("Тест", "123");
         assertEquals(1, result);
     }
+    @Test
+    public void testFindByNumberReturnsName(){
+        PhoneBook phoneBook = new PhoneBook();
+        phoneBook.add("Иван", "123");
+        String result = phoneBook.findByNumber("123");
+        assertEquals("Иван",result);
+    }
 
 
 

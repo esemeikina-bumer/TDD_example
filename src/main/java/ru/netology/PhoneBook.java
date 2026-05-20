@@ -21,5 +21,12 @@ import java.util.Map;
             // Возвращаем количество контактов (размер мапы)
             return contacts.size();
         }
-    }
-//}
+
+        //Создать пустой метод-заглушку findByNumber в классе PhoneBook, который только возвращает null.
+    //findByNumber — найти имя по номеру без полного перебора;
+        public String findByNumber(String number){
+            return null;
+        }
+
+}
+
