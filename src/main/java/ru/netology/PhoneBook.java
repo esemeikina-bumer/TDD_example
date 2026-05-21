@@ -4,6 +4,8 @@ package ru.netology;
 
 import java.util.HashMap;
 import java.util.Map;
+import java.util.Set;
+import java.util.TreeSet;
 
 //Создать пустой метод-заглушку add в классе PhoneBook, который только возвращает 0.
 //    public int  add(String name, String number){
@@ -13,12 +15,15 @@ import java.util.Map;
     public class PhoneBook {
     private Map<String, String> nameToNumber = new HashMap<>();
     private Map<String, String> numberToName = new HashMap<>();
+    private Set<String> sortedNames = new TreeSet<>();
+
 
     public int add(String name, String phoneNumber) {
         // Если имени нет - добавляем, если есть - ничего не делаем
         if (!nameToNumber.containsKey(name)) {
             nameToNumber.put(name, phoneNumber);
             numberToName.put(phoneNumber,name);
+            sortedNames.add(name);
         }
         // Возвращаем количество контактов (размер мапы)
         return nameToNumber.size();
@@ -44,5 +49,18 @@ import java.util.Map;
     }
 
 
+    // Временная заглушка - ничего не выводит
+    public void printAllNames() {
+        // заглушка: пустой метод
+        // TODO: реализовать вывод имен в алфавитном порядке
+    }
+
+//    public void printAllNames() {
+//        for (String name : sortedNames) {
+//            System.out.println(name);
+//        }
+//    }
+
 }
+
 
