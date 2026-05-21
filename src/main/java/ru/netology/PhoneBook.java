@@ -50,16 +50,16 @@ import java.util.TreeSet;
 
 
     // Временная заглушка - ничего не выводит
-    public void printAllNames() {
-        // заглушка: пустой метод
-        // TODO: реализовать вывод имен в алфавитном порядке
-    }
-
 //    public void printAllNames() {
-//        for (String name : sortedNames) {
-//            System.out.println(name);
-//        }
+//        // заглушка: пустой метод
+//        // TODO: реализовать вывод имен в алфавитном порядке
 //    }
+
+    public void printAllNames() {
+        for (String name : sortedNames) {
+            System.out.println(name);
+        }
+    }
 
 }
 
