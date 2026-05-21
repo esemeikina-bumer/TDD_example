@@ -37,6 +37,11 @@ import java.util.Map;
         return numberToName.get(number);
     }
 
+    //Создать пустой метод-заглушку findByName в классе PhoneBook, который только возвращает null.
+    public String findByName(String name){
+        return null;
+    }
+
 
 }
 

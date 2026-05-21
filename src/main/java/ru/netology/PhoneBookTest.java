@@ -19,6 +19,12 @@ public class PhoneBookTest {
         assertEquals("Иван",result);
     }
 
-
+    @Test
+    public void testFindByNameReturnsNumber(){
+        PhoneBook phoneBook = new PhoneBook();
+        phoneBook.add("Иван", "123");
+        String result = phoneBook.findByName("Иван");
+        assertEquals("123",result);
+    }
 
 }
